@@ -1,0 +1,15 @@
+{
+  "best_model": "RandomForest",
+  "best_params": {
+    "n_estimators": 1000,
+    "max_depth": 20,
+    "min_samples_leaf": 2
+  },
+  "cv_rmse_vnd": 3536548.9219998443,
+  "test_mae_vnd": 2608035.009938685,
+  "test_rmse_vnd": 3931801.9144766093,
+  "test_r2": 0.7029587388145531,
+  "target": "log_price_vnd",
+  "n_rows": 1235,
+  "kfold": 5
+}
